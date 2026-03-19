@@ -1,0 +1,10 @@
+---
+title: "Functions"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Functions}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `functions.Rmd.orig`.

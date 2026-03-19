@@ -1,0 +1,10 @@
+---
+title: "Runtime Options"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Runtime Options}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `runtime-options.Rmd.orig`.

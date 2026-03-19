@@ -1,0 +1,10 @@
+---
+title: "Language Reference"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Language Reference}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-reference.Rmd.orig`.

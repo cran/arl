@@ -1,0 +1,10 @@
+---
+title: "Modules and Imports"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Modules and Imports}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `modules.Rmd.orig`.

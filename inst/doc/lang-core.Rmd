@@ -1,0 +1,10 @@
+---
+title: "Standard Library: Core, R Interop, and Testing"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard Library: Core, R Interop, and Testing}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-core.Rmd.orig`.

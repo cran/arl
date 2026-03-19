@@ -1,0 +1,10 @@
+---
+title: "Standard Library: Math and Numeric Functions"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard Library: Math and Numeric Functions}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-math.Rmd.orig`.

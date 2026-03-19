@@ -1,0 +1,10 @@
+---
+title: "Arl Compared to Scheme"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Arl Compared to Scheme}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `arl-vs-scheme.Rmd.orig`.

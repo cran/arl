@@ -1,0 +1,10 @@
+---
+title: "Standard Library: Strings, Display, and I/O"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard Library: Strings, Display, and I/O}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-strings-io.Rmd.orig`.

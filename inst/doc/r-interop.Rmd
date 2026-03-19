@@ -1,0 +1,10 @@
+---
+title: "R Interop and Data Workflows"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{R Interop and Data Workflows}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `r-interop.Rmd.orig`.

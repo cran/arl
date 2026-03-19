@@ -1,0 +1,10 @@
+---
+title: "Documenting Functions and Macros"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Documenting Functions and Macros}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `documenting-functions-macros.Rmd.orig`.

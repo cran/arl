@@ -1,0 +1,10 @@
+---
+title: "Standard Library: Collections and Data Structures"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard Library: Collections and Data Structures}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-collections.Rmd.orig`.

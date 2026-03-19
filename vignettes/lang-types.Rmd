@@ -1,0 +1,10 @@
+---
+title: "Standard Library: Types, Equality, and Conversions"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard Library: Types, Equality, and Conversions}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-types.Rmd.orig`.

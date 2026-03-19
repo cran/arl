@@ -1,0 +1,10 @@
+---
+title: "Standard Library: Lists and Sequences"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Standard Library: Lists and Sequences}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `lang-list-seq.Rmd.orig`.

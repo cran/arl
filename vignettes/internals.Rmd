@@ -1,0 +1,10 @@
+---
+title: "Compiler and Internals"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Compiler and Internals}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `internals.Rmd.orig`.

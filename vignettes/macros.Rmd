@@ -1,0 +1,10 @@
+---
+title: "Macros and Quasiquote"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Macros and Quasiquote}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+Source and arl chunks are in `macros.Rmd.orig`.
